@@ -18,12 +18,101 @@ Select TWO Additional Features to Add
 
 <head>
   <title>Unit 5 Project</title>
-  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
   <style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("https://nypost.com/wp-content/uploads/sites/2/2018/10/shutterstock_398102080.jpg?quality=75&strip=all&w=1200");
 
+}
+
+.flip-card {
+  background-color: transparent;
+  width: 300px;
+  height: 300px;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: #bbb;
+  color: black;
+}
+
+.flip-card-back {
+  background-color: #2980b9;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.school {
+  color: rgb(162, 162, 245);
+}
+
+.dates {
+  color: blueviolet;
+}
+
+
+  .flip-card{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  
+  
   </style>
 </head>
 <body>
+
+
+
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://www.laguardiahs.org/ourpages/auto/2026/10/28/36317470/Guys%20and%20Dolls_Instagram.png?rnd=1793810285126" alt="Avatar" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <h1>December 2026</h1> 
+      <p>
+        <li class="dates">December 10, 7pm</li>
+        <li>December 11, 7pm </li>
+        <li class="dates">December 12, 7pm</li>
+        <li>December 13, 2 pm</li>
+        <li class="dates">December 17, 7pm</li>
+<li>December 18, 7pm</li>
+<li class="dates">december 19, 7pm </li>
+<li>december 20, 2pm </li>
+      </p> 
+      <p class="school">Fiorello H. LaGuardia High School
+        
+      </p>
+
+
+    </div>
+  </div>
+</div>
 
  
 
